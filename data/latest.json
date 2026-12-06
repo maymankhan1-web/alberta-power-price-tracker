@@ -1,41 +1,59 @@
 {
- "updated": "2026-12-05T14:11:08-06:00",
+ "updated": "2026-12-05T20:11:41-06:00",
  "source": "AESO (Alberta Electric System Operator), ets.aeso.ca",
  "projected": {
-  "hour_ending": 15,
-  "price": 25.39,
-  "as_of": "14:10"
+  "hour_ending": 21,
+  "price": 57.75,
+  "as_of": "20:11"
  },
  "smp": [
   {
-   "hour_ending": "12/05/2026 15",
-   "time": "14:00",
-   "price": 25.39,
-   "volume_mw": 100.0
+   "hour_ending": "12/05/2026 21",
+   "time": "20:00",
+   "price": 57.75,
+   "volume_mw": 68.0
   },
   {
-   "hour_ending": "12/05/2026 14",
-   "time": "13:00",
-   "price": 25.39,
-   "volume_mw": 100.0
+   "hour_ending": "12/05/2026 20",
+   "time": "19:00",
+   "price": 40.0,
+   "volume_mw": 11.0
   },
   {
-   "hour_ending": "12/05/2026 13",
-   "time": "12:29",
-   "price": 25.67,
-   "volume_mw": 90.0
+   "hour_ending": "12/05/2026 19",
+   "time": "18:44",
+   "price": 40.0,
+   "volume_mw": 11.0
   },
   {
-   "hour_ending": "12/05/2026 13",
-   "time": "12:00",
-   "price": 25.68,
-   "volume_mw": 100.0
+   "hour_ending": "12/05/2026 19",
+   "time": "18:40",
+   "price": 34.01,
+   "volume_mw": 45.0
   },
   {
-   "hour_ending": "12/05/2026 12",
-   "time": "11:00",
-   "price": 25.72,
-   "volume_mw": 100.0
+   "hour_ending": "12/05/2026 19",
+   "time": "18:02",
+   "price": 33.15,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/05/2026 19",
+   "time": "18:00",
+   "price": 33.06,
+   "volume_mw": 51.0
+  },
+  {
+   "hour_ending": "12/05/2026 18",
+   "time": "17:57",
+   "price": 33.3,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/05/2026 18",
+   "time": "17:00",
+   "price": 32.71,
+   "volume_mw": 50.0
   }
  ],
  "hourly": [
