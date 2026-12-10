@@ -1,101 +1,101 @@
 {
- "updated": "2026-12-09T06:29:55-06:00",
+ "updated": "2026-12-09T22:00:07-06:00",
  "source": "AESO (Alberta Electric System Operator), ets.aeso.ca",
  "projected": {
-  "hour_ending": 7,
-  "price": 19.31,
-  "as_of": "06:29"
+  "hour_ending": 22,
+  "price": 17.05,
+  "as_of": "21:59"
  },
  "smp": [
   {
-   "hour_ending": "12/09/2026 07",
-   "time": "06:00",
-   "price": 19.31,
-   "volume_mw": 32.0
-  },
-  {
-   "hour_ending": "12/09/2026 06",
-   "time": "05:56",
-   "price": 19.03,
+   "hour_ending": "12/09/2026 22",
+   "time": "21:46",
+   "price": 16.01,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/09/2026 06",
-   "time": "05:43",
-   "price": 19.01,
-   "volume_mw": 30.0
-  },
-  {
-   "hour_ending": "12/09/2026 06",
-   "time": "05:20",
+   "hour_ending": "12/09/2026 22",
+   "time": "21:36",
    "price": 16.79,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/09/2026 06",
-   "time": "05:11",
+   "hour_ending": "12/09/2026 22",
+   "time": "21:00",
+   "price": 17.53,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/09/2026 21",
+   "time": "20:49",
+   "price": 16.78,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/09/2026 21",
+   "time": "20:32",
+   "price": 17.54,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/09/2026 21",
+   "time": "20:00",
+   "price": 16.78,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/09/2026 20",
+   "time": "19:05",
+   "price": 16.78,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/09/2026 20",
+   "time": "19:00",
+   "price": 17.54,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/09/2026 19",
+   "time": "18:47",
+   "price": 17.54,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/09/2026 19",
+   "time": "18:31",
+   "price": 17.68,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/09/2026 19",
+   "time": "18:25",
    "price": 19.01,
    "volume_mw": 30.0
   },
   {
-   "hour_ending": "12/09/2026 06",
-   "time": "05:07",
-   "price": 19.03,
+   "hour_ending": "12/09/2026 19",
+   "time": "18:23",
+   "price": 22.98,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/09/2026 06",
-   "time": "05:00",
-   "price": 20.42,
-   "volume_mw": 1.0
+   "hour_ending": "12/09/2026 19",
+   "time": "18:22",
+   "price": 23.38,
+   "volume_mw": 45.0
   },
   {
-   "hour_ending": "12/09/2026 05",
-   "time": "04:38",
-   "price": 20.42,
-   "volume_mw": 10.0
+   "hour_ending": "12/09/2026 19",
+   "time": "18:17",
+   "price": 23.68,
+   "volume_mw": 45.0
   },
   {
-   "hour_ending": "12/09/2026 05",
-   "time": "04:17",
-   "price": 20.99,
-   "volume_mw": 31.0
-  },
-  {
-   "hour_ending": "12/09/2026 05",
-   "time": "04:00",
-   "price": 23.12,
-   "volume_mw": 70.0
-  },
-  {
-   "hour_ending": "12/09/2026 04",
-   "time": "03:35",
-   "price": 23.12,
-   "volume_mw": 70.0
-  },
-  {
-   "hour_ending": "12/09/2026 04",
-   "time": "03:33",
-   "price": 20.99,
-   "volume_mw": 31.0
-  },
-  {
-   "hour_ending": "12/09/2026 04",
-   "time": "03:15",
-   "price": 20.98,
-   "volume_mw": 31.0
-  },
-  {
-   "hour_ending": "12/09/2026 04",
-   "time": "03:04",
-   "price": 23.08,
-   "volume_mw": 35.0
-  },
-  {
-   "hour_ending": "12/09/2026 04",
-   "time": "03:00",
-   "price": 23.23,
-   "volume_mw": 30.0
+   "hour_ending": "12/09/2026 19",
+   "time": "18:00",
+   "price": 24.67,
+   "volume_mw": 155.0
   }
  ],
  "hourly": [
