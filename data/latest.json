@@ -1,254 +1,182 @@
 {
- "updated": "2026-12-12T13:25:32-06:00",
+ "updated": "2026-12-13T02:26:25-06:00",
  "source": "AESO (Alberta Electric System Operator), ets.aeso.ca",
  "projected": {
-  "hour_ending": 14,
-  "price": 15.64,
-  "as_of": "13:25"
+  "hour_ending": 3,
+  "price": 19.85,
+  "as_of": "02:26"
  },
  "smp": [
   {
-   "hour_ending": "12/12/2026 14",
-   "time": "13:00",
-   "price": 15.64,
-   "volume_mw": 155.0
-  },
-  {
-   "hour_ending": "12/12/2026 13",
-   "time": "12:46",
-   "price": 16.17,
+   "hour_ending": "12/13/2026 03",
+   "time": "02:23",
+   "price": 19.67,
    "volume_mw": 65.0
   },
   {
-   "hour_ending": "12/12/2026 13",
-   "time": "12:31",
-   "price": 15.64,
-   "volume_mw": 155.0
+   "hour_ending": "12/13/2026 03",
+   "time": "02:17",
+   "price": 19.87,
+   "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/12/2026 13",
-   "time": "12:04",
-   "price": 16.17,
+   "hour_ending": "12/13/2026 03",
+   "time": "02:12",
+   "price": 20.0,
+   "volume_mw": 30.0
+  },
+  {
+   "hour_ending": "12/13/2026 03",
+   "time": "02:06",
+   "price": 20.64,
+   "volume_mw": 31.0
+  },
+  {
+   "hour_ending": "12/13/2026 03",
+   "time": "02:00",
+   "price": 20.0,
+   "volume_mw": 30.0
+  },
+  {
+   "hour_ending": "12/13/2026 02",
+   "time": "01:57",
+   "price": 20.0,
+   "volume_mw": 30.0
+  },
+  {
+   "hour_ending": "12/13/2026 02",
+   "time": "01:37",
+   "price": 19.87,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/13/2026 02",
+   "time": "01:32",
+   "price": 19.67,
    "volume_mw": 65.0
   },
   {
-   "hour_ending": "12/12/2026 13",
-   "time": "12:00",
-   "price": 15.64,
-   "volume_mw": 155.0
+   "hour_ending": "12/13/2026 02",
+   "time": "01:28",
+   "price": 19.73,
+   "volume_mw": 35.0
   },
   {
-   "hour_ending": "12/12/2026 12",
-   "time": "11:35",
-   "price": 15.64,
-   "volume_mw": 155.0
-  },
-  {
-   "hour_ending": "12/12/2026 12",
-   "time": "11:32",
-   "price": 16.17,
+   "hour_ending": "12/13/2026 02",
+   "time": "01:15",
+   "price": 19.67,
    "volume_mw": 65.0
   },
   {
-   "hour_ending": "12/12/2026 12",
-   "time": "11:27",
-   "price": 15.64,
-   "volume_mw": 155.0
+   "hour_ending": "12/13/2026 02",
+   "time": "01:11",
+   "price": 19.84,
+   "volume_mw": 36.0
   },
   {
-   "hour_ending": "12/12/2026 12",
-   "time": "11:15",
-   "price": 16.56,
+   "hour_ending": "12/13/2026 02",
+   "time": "01:05",
+   "price": 20.0,
+   "volume_mw": 30.0
+  },
+  {
+   "hour_ending": "12/13/2026 02",
+   "time": "01:00",
+   "price": 19.87,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/13/2026 01",
+   "time": "24:47",
+   "price": 18.54,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/13/2026 01",
+   "time": "24:42",
+   "price": 18.55,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/13/2026 01",
+   "time": "24:32",
+   "price": 18.27,
    "volume_mw": 60.0
   },
   {
-   "hour_ending": "12/12/2026 12",
-   "time": "11:09",
+   "hour_ending": "12/13/2026 01",
+   "time": "24:27",
+   "price": 18.54,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/13/2026 01",
+   "time": "24:21",
+   "price": 17.9,
+   "volume_mw": 85.0
+  },
+  {
+   "hour_ending": "12/13/2026 01",
+   "time": "24:17",
+   "price": 18.54,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/13/2026 01",
+   "time": "24:13",
+   "price": 18.55,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/13/2026 01",
+   "time": "24:04",
+   "price": 17.89,
+   "volume_mw": 100.0
+  },
+  {
+   "hour_ending": "12/13/2026 01",
+   "time": "24:00",
+   "price": 19.03,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/12/2026 24",
+   "time": "23:59",
    "price": 16.87,
    "volume_mw": 85.0
   },
   {
-   "hour_ending": "12/12/2026 12",
-   "time": "11:00",
+   "hour_ending": "12/12/2026 24",
+   "time": "23:30",
    "price": 17.01,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/12/2026 11",
-   "time": "10:12",
-   "price": 17.01,
+   "hour_ending": "12/12/2026 24",
+   "time": "23:17",
+   "price": 17.89,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/12/2026 11",
-   "time": "10:06",
-   "price": 17.35,
+   "hour_ending": "12/12/2026 24",
+   "time": "23:09",
+   "price": 18.12,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/12/2026 11",
-   "time": "10:05",
-   "price": 17.63,
+   "hour_ending": "12/12/2026 24",
+   "time": "23:07",
+   "price": 18.27,
    "volume_mw": 60.0
   },
   {
-   "hour_ending": "12/12/2026 11",
-   "time": "10:04",
-   "price": 17.9,
-   "volume_mw": 50.0
-  },
-  {
-   "hour_ending": "12/12/2026 11",
-   "time": "10:00",
-   "price": 18.11,
-   "volume_mw": 50.0
+   "hour_ending": "12/12/2026 24",
+   "time": "23:00",
+   "price": 19.02,
+   "volume_mw": 31.0
   }
  ],
  "hourly": [
-  {
-   "hour_ending": "12/05/2026 01",
-   "price": 10.55,
-   "avg30": 29.4,
-   "ail_mw": 10771.0
-  },
-  {
-   "hour_ending": "12/05/2026 02",
-   "price": 13.41,
-   "avg30": 29.4,
-   "ail_mw": 10593.0
-  },
-  {
-   "hour_ending": "12/05/2026 03",
-   "price": 15.7,
-   "avg30": 29.42,
-   "ail_mw": 10501.0
-  },
-  {
-   "hour_ending": "12/05/2026 04",
-   "price": 15.96,
-   "avg30": 29.45,
-   "ail_mw": 10462.0
-  },
-  {
-   "hour_ending": "12/05/2026 05",
-   "price": 13.95,
-   "avg30": 29.47,
-   "ail_mw": 10411.0
-  },
-  {
-   "hour_ending": "12/05/2026 06",
-   "price": 17.17,
-   "avg30": 29.48,
-   "ail_mw": 10473.0
-  },
-  {
-   "hour_ending": "12/05/2026 07",
-   "price": 22.75,
-   "avg30": 29.5,
-   "ail_mw": 10712.0
-  },
-  {
-   "hour_ending": "12/05/2026 08",
-   "price": 25.33,
-   "avg30": 29.51,
-   "ail_mw": 11038.0
-  },
-  {
-   "hour_ending": "12/05/2026 09",
-   "price": 26.66,
-   "avg30": 29.53,
-   "ail_mw": 11364.0
-  },
-  {
-   "hour_ending": "12/05/2026 10",
-   "price": 26.19,
-   "avg30": 29.55,
-   "ail_mw": 11506.0
-  },
-  {
-   "hour_ending": "12/05/2026 11",
-   "price": 26.45,
-   "avg30": 29.57,
-   "ail_mw": 11505.0
-  },
-  {
-   "hour_ending": "12/05/2026 12",
-   "price": 25.72,
-   "avg30": 29.59,
-   "ail_mw": 11438.0
-  },
-  {
-   "hour_ending": "12/05/2026 13",
-   "price": 25.67,
-   "avg30": 29.61,
-   "ail_mw": 11336.0
-  },
-  {
-   "hour_ending": "12/05/2026 14",
-   "price": 25.39,
-   "avg30": 29.63,
-   "ail_mw": 11213.0
-  },
-  {
-   "hour_ending": "12/05/2026 15",
-   "price": 25.39,
-   "avg30": 29.65,
-   "ail_mw": 11120.0
-  },
-  {
-   "hour_ending": "12/05/2026 16",
-   "price": 25.26,
-   "avg30": 29.67,
-   "ail_mw": 11123.0
-  },
-  {
-   "hour_ending": "12/05/2026 17",
-   "price": 29.23,
-   "avg30": 29.69,
-   "ail_mw": 11267.0
-  },
-  {
-   "hour_ending": "12/05/2026 18",
-   "price": 32.74,
-   "avg30": 29.71,
-   "ail_mw": 11540.0
-  },
-  {
-   "hour_ending": "12/05/2026 19",
-   "price": 35.03,
-   "avg30": 29.74,
-   "ail_mw": 11675.0
-  },
-  {
-   "hour_ending": "12/05/2026 20",
-   "price": 40.0,
-   "avg30": 29.78,
-   "ail_mw": 11641.0
-  },
-  {
-   "hour_ending": "12/05/2026 21",
-   "price": 41.09,
-   "avg30": 29.82,
-   "ail_mw": 11559.0
-  },
-  {
-   "hour_ending": "12/05/2026 22",
-   "price": 33.35,
-   "avg30": 29.85,
-   "ail_mw": 11459.0
-  },
-  {
-   "hour_ending": "12/05/2026 23",
-   "price": 34.2,
-   "avg30": 29.88,
-   "ail_mw": 11297.0
-  },
-  {
-   "hour_ending": "12/05/2026 24",
-   "price": 40.68,
-   "avg30": 29.92,
-   "ail_mw": 11034.0
-  },
   {
    "hour_ending": "12/06/2026 01",
    "price": 25.74,
@@ -1112,6 +1040,150 @@
    "price": 16.45,
    "avg30": 30.82,
    "ail_mw": 11311.0
+  },
+  {
+   "hour_ending": "12/12/2026 01",
+   "price": 16.94,
+   "avg30": 30.84,
+   "ail_mw": 11086.0
+  },
+  {
+   "hour_ending": "12/12/2026 02",
+   "price": 17.85,
+   "avg30": 30.87,
+   "ail_mw": 10964.0
+  },
+  {
+   "hour_ending": "12/12/2026 03",
+   "price": 18.05,
+   "avg30": 30.89,
+   "ail_mw": 10880.0
+  },
+  {
+   "hour_ending": "12/12/2026 04",
+   "price": 18.3,
+   "avg30": 30.92,
+   "ail_mw": 10806.0
+  },
+  {
+   "hour_ending": "12/12/2026 05",
+   "price": 19.4,
+   "avg30": 30.95,
+   "ail_mw": 10775.0
+  },
+  {
+   "hour_ending": "12/12/2026 06",
+   "price": 18.03,
+   "avg30": 30.97,
+   "ail_mw": 10867.0
+  },
+  {
+   "hour_ending": "12/12/2026 07",
+   "price": 16.06,
+   "avg30": 30.97,
+   "ail_mw": 11052.0
+  },
+  {
+   "hour_ending": "12/12/2026 08",
+   "price": 17.04,
+   "avg30": 30.97,
+   "ail_mw": 11338.0
+  },
+  {
+   "hour_ending": "12/12/2026 09",
+   "price": 18.13,
+   "avg30": 30.97,
+   "ail_mw": 11644.0
+  },
+  {
+   "hour_ending": "12/12/2026 10",
+   "price": 18.28,
+   "avg30": 30.96,
+   "ail_mw": 11873.0
+  },
+  {
+   "hour_ending": "12/12/2026 11",
+   "price": 17.14,
+   "avg30": 30.95,
+   "ail_mw": 11921.0
+  },
+  {
+   "hour_ending": "12/12/2026 12",
+   "price": 16.18,
+   "avg30": 30.93,
+   "ail_mw": 11893.0
+  },
+  {
+   "hour_ending": "12/12/2026 13",
+   "price": 16.0,
+   "avg30": 30.82,
+   "ail_mw": 11784.0
+  },
+  {
+   "hour_ending": "12/12/2026 14",
+   "price": 15.8,
+   "avg30": 30.55,
+   "ail_mw": 11661.0
+  },
+  {
+   "hour_ending": "12/12/2026 15",
+   "price": 17.85,
+   "avg30": 30.4,
+   "ail_mw": 11610.0
+  },
+  {
+   "hour_ending": "12/12/2026 16",
+   "price": 19.01,
+   "avg30": 30.36,
+   "ail_mw": 11584.0
+  },
+  {
+   "hour_ending": "12/12/2026 17",
+   "price": 23.06,
+   "avg30": 30.36,
+   "ail_mw": 11686.0
+  },
+  {
+   "hour_ending": "12/12/2026 18",
+   "price": 26.12,
+   "avg30": 30.36,
+   "ail_mw": 11871.0
+  },
+  {
+   "hour_ending": "12/12/2026 19",
+   "price": 29.16,
+   "avg30": 30.37,
+   "ail_mw": 11943.0
+  },
+  {
+   "hour_ending": "12/12/2026 20",
+   "price": 26.58,
+   "avg30": 30.38,
+   "ail_mw": 11837.0
+  },
+  {
+   "hour_ending": "12/12/2026 21",
+   "price": 30.87,
+   "avg30": 30.4,
+   "ail_mw": 11735.0
+  },
+  {
+   "hour_ending": "12/12/2026 22",
+   "price": 27.9,
+   "avg30": 30.42,
+   "ail_mw": 11580.0
+  },
+  {
+   "hour_ending": "12/12/2026 23",
+   "price": 23.47,
+   "avg30": 30.43,
+   "ail_mw": 11418.0
+  },
+  {
+   "hour_ending": "12/12/2026 24",
+   "price": 17.62,
+   "avg30": 30.44,
+   "ail_mw": 11143.0
   }
  ]
 }
