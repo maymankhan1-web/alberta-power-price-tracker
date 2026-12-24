@@ -1,130 +1,106 @@
 {
- "updated": "2026-12-24T07:34:13-06:00",
+ "updated": "2026-12-24T13:52:04-06:00",
  "source": "AESO (Alberta Electric System Operator), ets.aeso.ca",
  "projected": {
-  "hour_ending": 8,
-  "price": 15.98,
-  "as_of": "07:34"
+  "hour_ending": 14,
+  "price": 12.4,
+  "as_of": "13:51"
  },
  "smp": [
   {
-   "hour_ending": "12/24/2026 08",
-   "time": "07:26",
-   "price": 16.24,
-   "volume_mw": 60.0
+   "hour_ending": "12/24/2026 14",
+   "time": "13:49",
+   "price": 13.42,
+   "volume_mw": 46.0
   },
   {
-   "hour_ending": "12/24/2026 08",
-   "time": "07:00",
-   "price": 15.64,
-   "volume_mw": 155.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:53",
-   "price": 15.64,
-   "volume_mw": 155.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:52",
-   "price": 15.39,
-   "volume_mw": 31.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:47",
-   "price": 15.38,
-   "volume_mw": 31.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:41",
-   "price": 15.03,
-   "volume_mw": 50.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:31",
-   "price": 14.46,
-   "volume_mw": 60.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:18",
-   "price": 14.38,
-   "volume_mw": 21.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:15",
-   "price": 13.91,
-   "volume_mw": 60.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:13",
-   "price": 14.46,
-   "volume_mw": 60.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:04",
-   "price": 13.66,
-   "volume_mw": 60.0
-  },
-  {
-   "hour_ending": "12/24/2026 07",
-   "time": "06:00",
-   "price": 13.67,
-   "volume_mw": 30.0
-  },
-  {
-   "hour_ending": "12/24/2026 06",
-   "time": "05:46",
-   "price": 13.66,
-   "volume_mw": 60.0
-  },
-  {
-   "hour_ending": "12/24/2026 06",
-   "time": "05:17",
-   "price": 13.67,
-   "volume_mw": 30.0
-  },
-  {
-   "hour_ending": "12/24/2026 06",
-   "time": "05:00",
-   "price": 13.66,
-   "volume_mw": 60.0
-  },
-  {
-   "hour_ending": "12/24/2026 05",
-   "time": "04:50",
-   "price": 13.39,
-   "volume_mw": 16.0
-  },
-  {
-   "hour_ending": "12/24/2026 05",
-   "time": "04:32",
+   "hour_ending": "12/24/2026 14",
+   "time": "13:34",
    "price": 11.78,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/24/2026 05",
-   "time": "04:16",
-   "price": 9.44,
+   "hour_ending": "12/24/2026 14",
+   "time": "13:23",
+   "price": 10.18,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/24/2026 05",
-   "time": "04:04",
-   "price": 0.06,
+   "hour_ending": "12/24/2026 14",
+   "time": "13:14",
+   "price": 13.13,
    "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/24/2026 05",
-   "time": "04:00",
-   "price": 8.63,
+   "hour_ending": "12/24/2026 14",
+   "time": "13:07",
+   "price": 13.42,
+   "volume_mw": 46.0
+  },
+  {
+   "hour_ending": "12/24/2026 14",
+   "time": "13:00",
+   "price": 13.65,
+   "volume_mw": 65.0
+  },
+  {
+   "hour_ending": "12/24/2026 13",
+   "time": "12:58",
+   "price": 14.46,
+   "volume_mw": 60.0
+  },
+  {
+   "hour_ending": "12/24/2026 13",
+   "time": "12:16",
+   "price": 15.15,
+   "volume_mw": 60.0
+  },
+  {
+   "hour_ending": "12/24/2026 13",
+   "time": "12:03",
+   "price": 15.15,
+   "volume_mw": 60.0
+  },
+  {
+   "hour_ending": "12/24/2026 13",
+   "time": "12:00",
+   "price": 15.62,
+   "volume_mw": 60.0
+  },
+  {
+   "hour_ending": "12/24/2026 12",
+   "time": "11:53",
+   "price": 15.62,
+   "volume_mw": 60.0
+  },
+  {
+   "hour_ending": "12/24/2026 12",
+   "time": "11:42",
+   "price": 15.64,
+   "volume_mw": 145.0
+  },
+  {
+   "hour_ending": "12/24/2026 12",
+   "time": "11:34",
+   "price": 16.73,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/24/2026 12",
+   "time": "11:00",
+   "price": 15.64,
+   "volume_mw": 145.0
+  },
+  {
+   "hour_ending": "12/24/2026 11",
+   "time": "10:53",
+   "price": 17.97,
+   "volume_mw": 65.0
+  },
+  {
+   "hour_ending": "12/24/2026 11",
+   "time": "10:00",
+   "price": 16.59,
    "volume_mw": 60.0
   }
  ],
