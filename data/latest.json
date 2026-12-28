@@ -1,95 +1,143 @@
 {
- "updated": "2026-12-27T14:29:13-06:00",
+ "updated": "2026-12-27T18:48:48-06:00",
  "source": "AESO (Alberta Electric System Operator), ets.aeso.ca",
  "projected": {
-  "hour_ending": 15,
-  "price": 0.0,
-  "as_of": "14:28"
+  "hour_ending": 19,
+  "price": 23.5,
+  "as_of": "18:48"
  },
  "smp": [
   {
-   "hour_ending": "12/27/2026 15",
-   "time": "14:00",
-   "price": 0.0,
-   "volume_mw": 11.0
+   "hour_ending": "12/27/2026 19",
+   "time": "18:46",
+   "price": 23.87,
+   "volume_mw": 100.0
   },
   {
-   "hour_ending": "12/27/2026 14",
-   "time": "13:46",
-   "price": 0.0,
-   "volume_mw": 11.0
+   "hour_ending": "12/27/2026 19",
+   "time": "18:00",
+   "price": 23.39,
+   "volume_mw": 95.0
   },
   {
-   "hour_ending": "12/27/2026 14",
-   "time": "13:39",
-   "price": 0.0,
-   "volume_mw": 14.0
+   "hour_ending": "12/27/2026 18",
+   "time": "17:41",
+   "price": 23.39,
+   "volume_mw": 95.0
   },
   {
-   "hour_ending": "12/27/2026 14",
-   "time": "13:29",
-   "price": 0.0,
-   "volume_mw": 16.0
+   "hour_ending": "12/27/2026 18",
+   "time": "17:32",
+   "price": 20.22,
+   "volume_mw": 35.0
   },
   {
-   "hour_ending": "12/27/2026 14",
-   "time": "13:03",
-   "price": 0.0,
-   "volume_mw": 19.0
+   "hour_ending": "12/27/2026 18",
+   "time": "17:08",
+   "price": 18.42,
+   "volume_mw": 40.0
   },
   {
-   "hour_ending": "12/27/2026 14",
-   "time": "13:00",
-   "price": 0.0,
-   "volume_mw": 20.0
+   "hour_ending": "12/27/2026 18",
+   "time": "17:00",
+   "price": 16.05,
+   "volume_mw": 65.0
   },
   {
-   "hour_ending": "12/27/2026 13",
-   "time": "12:07",
-   "price": 0.0,
-   "volume_mw": 20.0
+   "hour_ending": "12/27/2026 17",
+   "time": "16:53",
+   "price": 15.33,
+   "volume_mw": 31.0
   },
   {
-   "hour_ending": "12/27/2026 13",
-   "time": "12:00",
-   "price": 0.0,
-   "volume_mw": 19.0
+   "hour_ending": "12/27/2026 17",
+   "time": "16:46",
+   "price": 15.29,
+   "volume_mw": 60.0
   },
   {
-   "hour_ending": "12/27/2026 12",
-   "time": "11:37",
-   "price": 0.0,
-   "volume_mw": 19.0
+   "hour_ending": "12/27/2026 17",
+   "time": "16:42",
+   "price": 15.14,
+   "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/27/2026 12",
-   "time": "11:27",
-   "price": 0.0,
-   "volume_mw": 16.0
+   "hour_ending": "12/27/2026 17",
+   "time": "16:39",
+   "price": 15.13,
+   "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/27/2026 12",
-   "time": "11:22",
-   "price": 0.0,
-   "volume_mw": 14.0
+   "hour_ending": "12/27/2026 17",
+   "time": "16:29",
+   "price": 14.43,
+   "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/27/2026 12",
-   "time": "11:07",
-   "price": 0.0,
-   "volume_mw": 16.0
+   "hour_ending": "12/27/2026 17",
+   "time": "16:16",
+   "price": 13.74,
+   "volume_mw": 50.0
   },
   {
-   "hour_ending": "12/27/2026 12",
-   "time": "11:04",
-   "price": 0.0,
-   "volume_mw": 14.0
+   "hour_ending": "12/27/2026 17",
+   "time": "16:00",
+   "price": 13.37,
+   "volume_mw": 60.0
   },
   {
-   "hour_ending": "12/27/2026 12",
-   "time": "11:00",
-   "price": 0.0,
-   "volume_mw": 14.0
+   "hour_ending": "12/27/2026 16",
+   "time": "15:53",
+   "price": 13.37,
+   "volume_mw": 60.0
+  },
+  {
+   "hour_ending": "12/27/2026 16",
+   "time": "15:50",
+   "price": 13.12,
+   "volume_mw": 60.0
+  },
+  {
+   "hour_ending": "12/27/2026 16",
+   "time": "15:44",
+   "price": 12.6,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/27/2026 16",
+   "time": "15:43",
+   "price": 11.11,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/27/2026 16",
+   "time": "15:34",
+   "price": 10.58,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/27/2026 16",
+   "time": "15:29",
+   "price": 10.17,
+   "volume_mw": 50.0
+  },
+  {
+   "hour_ending": "12/27/2026 16",
+   "time": "15:04",
+   "price": 8.9,
+   "volume_mw": 60.0
+  },
+  {
+   "hour_ending": "12/27/2026 16",
+   "time": "15:03",
+   "price": 7.92,
+   "volume_mw": 55.0
+  },
+  {
+   "hour_ending": "12/27/2026 16",
+   "time": "15:00",
+   "price": 7.91,
+   "volume_mw": 100.0
   }
  ],
  "hourly": [
